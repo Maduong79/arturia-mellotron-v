@@ -62,3 +62,4 @@ Set the speed drift to a small, fixed amount on day one and never automate it. T
 Arturia and Mellotron are trademarks of their respective owners. This page is an independent write-up and is not affiliated with or endorsed by Arturia. Behaviour of the plugin may vary between versions.
 
 <!-- m:771d784b27 -->
+
